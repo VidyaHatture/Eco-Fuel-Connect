@@ -1,0 +1,21 @@
+# Environment files
+.env
+
+# XAMPP / WAMP
+xampp/
+wamp/
+MAMP/
+
+# Database dumps (optional)
+*.sql
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
